@@ -1,0 +1,39 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Aarav Sharma",
+      "section": "A",
+      "marks": 92,
+      "grade": "A+"
+    },
+    {
+      "id": 2,
+      "name": "Priya Patel",
+      "section": "A",
+      "marks": 85,
+      "grade": "A"
+    },
+    {
+      "id": 3,
+      "name": "Rohan Verma",
+      "section": "B",
+      "marks": 76,
+      "grade": "B+"
+    },
+    {
+      "id": 4,
+      "name": "Sneha Nair",
+      "section": "B",
+      "marks": 64,
+      "grade": "B"
+    },
+    {
+      "id": 5,
+      "name": "Kabir Mehta",
+      "section": "C",
+      "marks": 48,
+      "grade": "C"
+    }
+  ]
+}
